@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <title>Ярослав | Game Developer</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Game Developer | Trading Bots | UI/UX">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; 
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 1400px; margin: 0 auto; padding: 20px;
+        }
+        h1 { 
+            color: white; text-align: center; 
+            font-size: clamp(2em, 5vw, 3.5em); 
+            margin-bottom: 10px;
+            text-shadow: 0 4px 8px rgba(0,0,0,0.3);
+        }
+        .subtitle { 
+            color: rgba(255,255,255,0.95); 
+            text-align: center; 
+            margin-bottom: 30px;
+            font-size: 1.3em;
+            font-weight: 300;
+        }
+        .iframe-container {
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+            background: white;
+        }
+        iframe { 
+            width: 100%; 
+            height: 85vh; 
+            border: none; 
+            display: block;
+        }
+        @media (max-width: 768px) {
+            .container { padding: 15px; }
+            iframe { height: 75vh; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Ярослав</h1>
+        <p class="subtitle">Game Developer • Trading Bots • UI/UX</p>
+        
+        <div class="iframe-container">
+            <!-- ТВОЙ IFRAME -->
+            <iframe src="https://www.notioniframe.com/notion/txmn690mfif" 
+                    style="width: 100%; height: 100vh; border: 0; padding: 0"></iframe>
+        </div>
+    </div>
+</body>
+</html>
