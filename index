@@ -52,7 +52,6 @@
         <p class="subtitle">Game Developer • Trading Bots • UI/UX</p>
         
         <div class="iframe-container">
-            <!-- ТВОЙ IFRAME -->
             <iframe src="https://www.notioniframe.com/notion/txmn690mfif" 
                     style="width: 100%; height: 100vh; border: 0; padding: 0"></iframe>
         </div>
